@@ -1,0 +1,24 @@
+{
+  "name": "postkey",
+  "displayName": "Postkey",
+  "version": "1.0.0",
+  "description": "Agentic Instagram DM automation and social media scheduling through Postkey's hosted MCP server: comment-to-DM links, follow to unlock, inbox replies, video edits, and analytics.",
+  "author": {
+    "name": "Rabbithole LLC",
+    "email": "support@postkey.pro"
+  },
+  "homepage": "https://postkey.pro/docs/mcp",
+  "repository": "https://github.com/Rabbithole-llc/postkey-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "dm-automation",
+    "comment-to-dm",
+    "social-media",
+    "scheduling",
+    "video-editing",
+    "analytics",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
